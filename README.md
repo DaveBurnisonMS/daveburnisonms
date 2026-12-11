@@ -13,6 +13,10 @@ The vast majority of my time is spent keeping up with all of the latest and grea
 
 ## Past Events 🗣️
 
+### Microsoft Ignite 2026
++ [Getting the most out of GitHub Copilot and Azure DevOps](https://ignite.microsoft.com/en-US/sessions/1787856617376001E61G-1791814922219001CGjY) - Azure DevOps customers can use **GitHub Copilot** and agentic workflows whether their **repositories are hosted in Azure Repos or GitHub**. In this session from Microsoft Ignite, we demonstrate Copilot code review for Azure Repos and show how to use the Azure DevOps MCP Server with Visual Studio Code, GitHub CLI, and GitHub Copilot app. We also cover how to use Copilot Autofix with GitHub Advanced Security for Azure DevOps.
++ [Manage GitHub Copilot spending and understand team adoption](https://ignite.microsoft.com/en-US/speakers/177730559163ignite27-1767921736599001xwQ1) - Make informed decisions about your Copilot investment. Explore how model choices, agent workflows, and GitHub Actions contribute to development costs, then use billing reports, budgets, and alerts to manage spending. Learn to interpret adoption and engagement trends, spot underused capabilities, and target support where teams need it. IT admins and engineering leaders will leave with practical steps to manage costs and help developers use Copilot effectively.
+
 ### Microsoft Build 2026
 + [Azure DevOps meets GitHub, the path to AI powered SDLC](https://build.microsoft.com/en-US/sessions/BRK202) 2026-06-03 - Azure DevOps and GitHub are better together—and the integration keeps getting smarter. In this demo-heavy session, you’ll see how hybrid patterns that connect GitHub with Azure Boards and Azure Pipelines enable Agentic DevOps. See the all of the newest AI-powered capabilities in Azure DevOps. Plus, hear how Microsoft's engineering teams adopted this approach and what they gained. (Co-presented with [Dan Hellem | LinkedIn](https://www.linkedin.com/in/danhellem/)) For related resources see https://aka.ms/build26/BRK202
 
